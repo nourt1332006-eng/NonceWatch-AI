@@ -1,0 +1,42 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+# Backup files
+*.backup
+*.before-*
+
+# Local controlled test script
+backend/controlled_normal_test.py
+
+# Backup files with extensions
+*.backup.*
+*_backup.*
+
+# Old Git history
+.git_old/
+
+# Pytest cache
+.pytest_cache/
